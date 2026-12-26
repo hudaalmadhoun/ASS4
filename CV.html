@@ -7,183 +7,163 @@
     <title>السيرة الذاتية | هدى أحمد فايز المدهون</title>
 
     <style>
-        /* التنسيق العام للصفحة */
+        * {
+            box-sizing: border-box;
+        }
+
+        /* TODO 1: Body & Font Styling */
         body {
-            font-family: Arial, sans-serif;
-            background-color: #f2f5f9;
-            color: #333;
-            margin: 0 auto;
-            padding: 30px;
-            max-width: 950px;
-            line-height: 1.8;
+            font-family: 'Inter', Tahoma, sans-serif;
+            background-color: #0f0f1a;
+            color: #e2e8f0;
+            margin: 0;
+            padding: 30px 15px;
+            line-height: 1.7;
         }
 
-        /* الحاوية الرئيسية */
+        /* TODO 6: Container Shadow */
         .cv-container {
-            background-color: white;
-            padding: 30px;
+            max-width: 900px;
+            margin: 0 auto;
+            background-color: #1a1a2e;
+            padding: 35px;
             border-radius: 12px;
-            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+            box-shadow: 0 5px 30px rgba(0, 0, 0, 0.3);
         }
 
-        /* تنسيق الصورة الشخصية */
-        .profile {
+        /* TODO 2: Header with Gradient */
+        .cv-header {
+            background: linear-gradient(135deg, #1a1a2e, #16213e);
             text-align: center;
-            margin: 20px 0;
-        }
-
-        .profile img {
-            width: 140px;
-            height: 140px;
-            border-radius: 50%;
-            border: 4px solid #2ecc71;
-            object-fit: cover;
-            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
-        }
-
-        /* تنسيق العنوان الرئيسي */
-        h1 {
-            background: linear-gradient(135deg, #123c69, #2874a6);
-            color: white;
-            text-align: center;
-            padding: 25px;
+            padding: 30px 20px;
             border-radius: 10px;
-            margin-bottom: 10px;
-            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+            border: 1px solid #2a2a4a;
+            margin-bottom: 25px;
         }
 
-        /* تنسيق المعلومات الشخصية */
-        .personal-info {
-            text-align: center;
-            background-color: #eaf2f8;
-            padding: 15px;
-            border-radius: 8px;
+        /* TODO 7: Circular Photo */
+        .profile-photo {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            border: 3px solid #4caf50;
+            box-shadow: 0 4px 15px rgba(76, 175, 80, 0.3);
+            object-fit: cover;
+            margin-bottom: 15px;
         }
 
-        /* تنسيق روابط التنقل */
+        h1 {
+            margin: 10px 0 5px;
+            color: #ffffff;
+            font-size: 2rem;
+        }
+
+        .subtitle {
+            color: #94a3b8;
+            font-size: 1.1rem;
+            margin-bottom: 15px;
+        }
+
         .navigation {
             text-align: center;
-            background-color: #eaf2f8;
-            padding: 15px;
+            background-color: #16213e;
+            padding: 12px;
             border-radius: 8px;
+            margin-bottom: 20px;
         }
 
+        /* TODO 5: Link Styling */
         a {
-            color: #21618c;
+            color: #4caf50;
             text-decoration: none;
-            transition: color 0.3s;
+            transition: color 0.3s ease;
         }
 
-        /* تغيير لون الرابط عند مرور المؤشر */
         a:hover {
-            color: #e67e22;
+            color: #81c784;
             text-decoration: underline;
         }
 
-        /* تنسيق العناوين */
         h2 {
-            color: #154360;
-            border-bottom: 2px solid #2874a6;
+            color: #4caf50;
+            border-bottom: 2px solid #2a2a4a;
             padding-bottom: 8px;
             margin-top: 30px;
         }
 
         h3 {
-            color: #2874a6;
+            color: #cbd5e1;
             margin-top: 20px;
+            font-size: 1.05rem;
         }
 
-        /* تنسيق أقسام السيرة */
-        section {
-            padding: 5px 10px;
-            margin-bottom: 15px;
-        }
-
-        section > p,
-        section > ul,
-        section > ol {
-            background-color: #f8f9fa;
-            padding: 15px 35px;
-            border-radius: 8px;
-        }
-
-        /* تنسيق المهارات على شكل شارات */
-        #skills ul {
+        /* TODO 3: Skills as Tags */
+        .skills-section ul {
             list-style: none;
-            padding: 10px;
+            padding: 0;
         }
 
-        #skills ul li {
+        .skills-section ul li {
             display: inline-block;
-            background-color: #d6eaf8;
-            color: #154360;
-            padding: 6px 14px;
-            margin: 5px;
+            background: #16213e;
+            color: #4caf50;
+            border: 1px solid #4caf50;
+            padding: 5px 15px;
             border-radius: 20px;
+            margin: 5px;
+            font-size: 0.9rem;
         }
 
-        /* تنسيق القوائم */
-        li {
-            margin-bottom: 7px;
-        }
-
-        /* تنسيق الجداول */
+        /* TODO 4: Styled Table */
         table {
             width: 100%;
             border-collapse: collapse;
             margin-top: 15px;
-            background-color: white;
         }
 
         th, td {
-            border: 1px solid #ddd;
+            border: 1px solid #2a2a4a;
             padding: 12px;
             text-align: right;
         }
 
         th {
-            background-color: #2874a6;
-            color: white;
+            background-color: #16213e;
+            color: #4caf50;
         }
 
-        /* تغيير لون الصفوف بالتناوب */
         tr:nth-child(even) {
-            background-color: #eaf2f8;
+            background-color: rgba(255, 255, 255, 0.04);
         }
 
-        tr:nth-child(odd) {
-            background-color: white;
-        }
-
-        /* الخط الفاصل */
         hr {
             border: none;
-            border-top: 1px solid #ccd1d1;
+            border-top: 1px solid #2a2a4a;
             margin: 25px 0;
         }
 
-        /* تنسيق نهاية السيرة */
         .footer {
             text-align: center;
-            background-color: #eaf2f8;
-            padding: 15px;
-            border-radius: 8px;
-            margin-top: 25px;
+            color: #94a3b8;
+            margin-top: 20px;
         }
 
-        /* تنسيق الشاشات الصغيرة */
+        /* Responsive Design */
         @media (max-width: 600px) {
-            body {
-                padding: 10px;
-            }
-
             .cv-container {
                 padding: 15px;
             }
 
-            .navigation a {
-                display: inline-block;
-                margin: 5px;
+            .cv-header p {
+                overflow-wrap: anywhere;
+            }
+
+            table {
+                font-size: 13px;
+            }
+
+            th, td {
+                padding: 8px;
             }
         }
     </style>
@@ -193,7 +173,6 @@
 
 <div class="cv-container">
 
-    <!-- روابط تنقل داخل الصفحة -->
     <p class="navigation">
         <a href="#summary">الملخص المهني</a> |
         <a href="#education">المؤهل العلمي</a> |
@@ -203,29 +182,40 @@
         <a href="#languages">اللغات</a>
     </p>
 
-    <hr>
+    <header class="cv-header">
 
-    <!-- الصورة الشخصية -->
-    <div class="profile">
-        <img src="profile.jpeg" alt="الصورة الشخصية لهدى أحمد فايز المدهون">
-    </div>
+        <img src="profile.jpeg"
+             alt="هدى أحمد فايز المدهون"
+             class="profile-photo">
 
-    <h1 id="top">هدى أحمد فايز المدهون</h1>
+        <h1 id="top">هدى أحمد فايز المدهون</h1>
 
-    <p style="text-align: center;">
-        <mark>طالبة هندسة نظم ذكية وحاسوب</mark> — غزة، فلسطين
-    </p>
+        <p class="subtitle">
+            طالبة هندسة نظم ذكية وحاسوب — غزة، فلسطين
+        </p>
 
-    <p class="personal-info">
-        الهاتف: <a href="tel:+972569682200">+972569682200</a><br>
-        البريد الإلكتروني: <a href="mailto:hudaalmadhoun20@gmail.com">hudaalmadhoun20@gmail.com</a><br>
-        LinkedIn: <a href="https://www.linkedin.com/in/huda-al-madhoun-621580345" target="_blank">linkedin.com/in/huda-al-madhoun-621580345</a>
-    </p>
+        <p>
+            الهاتف:
+            <a href="tel:+972569682200">+972569682200</a> |
+
+            البريد الإلكتروني:
+            <a href="mailto:hudaalmadhoun20@gmail.com">
+                hudaalmadhoun20@gmail.com
+            </a> |
+
+            LinkedIn:
+            <a href="https://www.linkedin.com/in/huda-al-madhoun-621580345"
+               target="_blank"
+               rel="noopener noreferrer">حسابي الشخصي</a>
+        </p>
+
+    </header>
 
     <section>
         <h2 id="summary">الملخص المهني</h2>
+
         <p>
-            <mark>طالبة هندسة نظم ذكية وحاسوب</mark>، أركّز على تطوير البرمجيات، إدارة قواعد البيانات،
+            طالبة هندسة نظم ذكية وحاسوب، أركّز على تطوير البرمجيات، إدارة قواعد البيانات،
             وتطبيقات الذكاء الاصطناعي وصياغة الأوامر النصية (<em>Prompt Engineering</em>)، إلى جانب تصميم
             ومحاكاة شبكات الحاسوب وبناء حلول تقنية عملية. أمتلك أيضاً مهارات في العمل الجماعي،
             التواصل الفعّال، وتنظيم المهام وإدارة المشاريع. أسعى إلى تطوير مهاراتي الهندسية والبرمجية
@@ -235,21 +225,37 @@
 
     <section>
         <h2 id="education">المؤهل العلمي</h2>
-        <p>
-            <strong>بكالوريوس هندسة النظم الذكية والحاسوب</strong><br>
-            جامعة الأقصى – كلية الهندسة
-        </p>
-        <ul>
-            <li>السنة الدراسية: الثالثة</li>
-            <li>المعدل التراكمي: <strong>93.26%</strong></li>
-            <li>التخرج المتوقع: 2028</li>
-        </ul>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>السنة</th>
+                    <th>الجامعة / الجهة</th>
+                    <th>الدرجة العلمية / الشهادة</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                <tr>
+                    <td>2023 - 2028 (متوقع)</td>
+                    <td>جامعة الأقصى – كلية الهندسة</td>
+                    <td>بكالوريوس هندسة النظم الذكية والحاسوب (المعدل: 93.26%)</td>
+                </tr>
+
+                <tr>
+                    <td>2024 - 2025</td>
+                    <td>منصة DataCamp و NawrasEdu</td>
+                    <td>شهادات في برمجة Python وتطوير المهارات التقنية</td>
+                </tr>
+            </tbody>
+        </table>
     </section>
 
-    <section>
-        <h2 id="skills">المهارات</h2>
+    <section id="skills" class="skills-section">
+        <h2>المهارات</h2>
 
         <h3>المهارات التقنية والتخصصية</h3>
+
         <ul>
             <li>أساسيات تطوير البرمجيات (Software Development)</li>
             <li>إدارة قواعد البيانات (Database Management)</li>
@@ -260,6 +266,7 @@
         </ul>
 
         <h3>المهارات الإدارية والتنظيمية</h3>
+
         <ul>
             <li>إدارة وتنظيم المبادرات المجتمعية</li>
             <li>تخطيط الأنشطة والفعاليات المجتمعية</li>
@@ -268,6 +275,7 @@
         </ul>
 
         <h3>المهارات الشخصية والعامة</h3>
+
         <ul>
             <li>التواصل الفعّال والعمل ضمن الفريق</li>
             <li>حل المشكلات واتخاذ القرارات</li>
@@ -280,8 +288,9 @@
         </ul>
     </section>
 
-    <section>
+    <section class="skills-section">
         <h2 id="tools">لغات البرمجة والأدوات</h2>
+
         <ul>
             <li>Python</li>
             <li>Java (OOP &amp; Data Structures)</li>
@@ -296,27 +305,32 @@
 
     <section>
         <h2 id="courses">الدورات التدريبية والشهادات</h2>
+
         <ol>
             <li>دورة لغة البرمجة Python – منصة DataCamp</li>
             <li>دورة أساسيات البرمجة (Programming Fundamentals)</li>
             <li>دورة استخدام أدوات الذكاء الاصطناعي (AI Tools)</li>
+
             <li>
                 سلسلة تطوير المهارات التقنية – NawrasEdu، وتشمل:
+
                 <ul>
                     <li>التعامل مع أدوات الذكاء الاصطناعي</li>
                     <li>أساسيات إدارة المشاريع</li>
                     <li>بناء الهوية المهنية وتحسين السيرة الذاتية وحساب LinkedIn</li>
                 </ul>
             </li>
+
             <li>دورة التواصل الفعّال والمبادرات المجتمعية</li>
             <li>دورة العمل الحر (Freelancing)</li>
             <li>دورة إعداد المدربين (Training of Trainers – TOT)</li>
-            <li>دورة التسويق الرقمي (Digital Marketing) </li>
+            <li>دورة التسويق الرقمي (Digital Marketing) – قيد الدراسة</li>
         </ol>
     </section>
 
     <section>
         <h2 id="languages">اللغات</h2>
+
         <ul>
             <li><strong>العربية:</strong> اللغة الأم</li>
             <li><strong>الإنجليزية:</strong> جيد (متوسط – فوق المتوسط)</li>
@@ -325,11 +339,15 @@
 
     <hr>
 
-    <div class="footer">
-        <p><small>هدى أحمد فايز المدهون - السيرة الذاتية 2026</small></p>
-        <!-- رابط داخلي يعيد إلى العنصر الذي يحمل id="top" -->
-        <p><a href="#top">العودة إلى الأعلى</a></p>
-    </div>
+    <footer class="footer">
+        <p>
+            <small>هدى أحمد فايز المدهون - السيرة الذاتية 2026</small>
+        </p>
+
+        <p>
+            <a href="#top">العودة إلى الأعلى</a>
+        </p>
+    </footer>
 
 </div>
 
